@@ -1,4 +1,4 @@
-[English](README.md) | [Русский](README_RU.md) | [日本語](README_JA.md) | [한국어](README_KO.md) | [简体中文](README_ZH.md)
+[English](README.md) | [Русский](README.RU.md) | [日本語](README.JA.md) | [한국어](README.KO.md) | [简体中文](README.ZH.md)
 
 # 🌈 SuperPickaxe — Rainbow Hyper Pickaxe
 

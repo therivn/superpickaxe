@@ -1,4 +1,5 @@
-[English](README.md) | [Русский](README_RU.md) | [日本語](README_JA.md) | [한국어](README_KO.md) | [简体中文](README_ZH.md)
+[English](README.md) | [Русский](README.ru.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [简体中文](README_ZH.md)
+
 
 
 # 🌈 SuperPickaxe — レインボーハイパーピッケル

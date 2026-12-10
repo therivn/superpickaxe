@@ -1,3 +1,5 @@
+[English](README.md) | [Русский](README_RU.md) | [日本語](README_JA.md) | [한국어](README_KO.md) | [简体中文](README_ZH.md)
+
 # 🌈 SuperPickaxe — Rainbow Hyper Pickaxe
 
 A lightweight **Minecraft Fabric 26.3** mod that adds the animated **Rainbow Hyper Pickaxe** (*«Радужная кирка мироздания»*) — an endgame mining tool inspired by classic *Avaritia* modpacks.
